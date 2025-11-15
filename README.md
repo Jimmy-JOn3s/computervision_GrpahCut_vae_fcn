@@ -75,10 +75,24 @@ This will install all required packages including:
 - Evaluates using mIoU (mean Intersection over Union) and pixel accuracy
 - Visualizes training curves and test predictions
 
-**Dataset Requirements:**
-- COCO 2017 validation images (located in `data/coco/val2017/`)
-- COCO annotations (located in `data/coco/annotations/`)
-- These should already be downloaded. If not, the notebook will guide you.
+**Dataset Setup:**
+The COCO dataset will need to be downloaded manually (due to size):
+```bash
+# Download COCO val2017 images (777MB)
+cd data
+mkdir -p coco
+cd coco
+curl -O http://images.cocodataset.org/zips/val2017.zip
+unzip val2017.zip
+
+# Download COCO annotations (241MB)
+curl -O http://images.cocodataset.org/annotations/annotations_trainval2017.zip
+unzip annotations_trainval2017.zip
+```
+
+Or download directly from [COCO Dataset](https://cocodataset.org/#download) and extract to:
+- Images: `data/coco/val2017/`
+- Annotations: `data/coco/annotations/`
 
 ---
 
